@@ -6,18 +6,18 @@ const config: Config = {
     extend: {
       colors: {
         space: {
-          950: "#030712",
-          900: "#071329",
-          800: "#0b1d3a",
-          700: "#142b49"
+          950: "#090506",
+          900: "#1b080a",
+          800: "#321014",
+          700: "#4c171c"
         },
-        accent: "#3b82f6"
+        accent: "#ef4444"
       },
       fontFamily: {
         sans: ["Arial", "Helvetica", "sans-serif"]
       },
       boxShadow: {
-        glow: "0 0 45px rgba(59,130,246,.22)"
+        glow: "0 0 45px rgba(239,68,68,.22)"
       }
     }
   },

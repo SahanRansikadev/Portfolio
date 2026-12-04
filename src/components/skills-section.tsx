@@ -20,7 +20,7 @@ export function SkillsSection() {
           {groups.map(({ icon: Icon, title, items }) => (
             <div key={title} className="glass-card p-7">
               <div className="mb-6 flex items-center gap-3">
-                <span className="rounded-xl bg-blue-400/10 p-3 text-blue-300"><Icon size={22} /></span>
+                <span className="rounded-xl bg-red-400/10 p-3 text-red-300"><Icon size={22} /></span>
                 <h3 className="text-xl font-bold text-white">{title}</h3>
               </div>
               <div className="flex flex-wrap gap-2">

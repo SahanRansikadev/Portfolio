@@ -4,7 +4,6 @@ export function SpaceBackground() {
       <div className="stars stars-one" />
       <div className="stars stars-two" />
       <div className="planet planet-large" />
-      <div className="planet planet-small" />
       <div className="orbit orbit-one" />
       <div className="orbit orbit-two" />
       <div className="rocket"><span>🚀</span></div>

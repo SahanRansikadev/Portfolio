@@ -14,7 +14,7 @@ export function Footer() {
             <a aria-label="Instagram" className="social-link" href="#" target="_blank" rel="noreferrer"><Instagram size={18} /></a>
           </div>
         </div>
-        <a href="#hero" aria-label="Back to top" className="rounded-full border border-white/10 p-3 text-blue-200 transition hover:border-blue-400 hover:text-blue-300"><ArrowUp size={19} /></a>
+        <a href="#hero" aria-label="Back to top" className="rounded-full border border-white/10 p-3 text-red-200 transition hover:border-red-400 hover:text-red-300"><ArrowUp size={19} /></a>
       </div>
     </footer>
   );

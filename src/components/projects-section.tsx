@@ -31,14 +31,14 @@ export function ProjectsSection() {
           {projects.map(({ icon: Icon, name, type, description, tags, link }) => (
             <article key={name} className="project-card group">
               <div className="mb-7 flex items-start justify-between">
-                <span className="rounded-2xl border border-blue-300/20 bg-blue-400/10 p-4 text-blue-200"><Icon size={27} /></span>
-                <Code2 className="text-slate-600 transition group-hover:text-blue-300" size={20} />
+                <span className="rounded-2xl border border-red-300/20 bg-red-400/10 p-4 text-red-200"><Icon size={27} /></span>
+                <Code2 className="text-slate-600 transition group-hover:text-red-300" size={20} />
               </div>
-              <p className="text-xs font-semibold uppercase tracking-[.18em] text-blue-300">{type}</p>
+              <p className="text-xs font-semibold uppercase tracking-[.18em] text-red-300">{type}</p>
               <h3 className="mt-2 text-2xl font-bold text-white">{name}</h3>
               <p className="mt-4 min-h-24 text-sm leading-7 text-slate-400">{description}</p>
               <div className="mt-6 flex flex-wrap gap-2">{tags.map(tag => <span className="skill-pill" key={tag}>{tag}</span>)}</div>
-              <a href={link} className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-blue-200 transition hover:text-blue-300">
+              <a href={link} className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-red-200 transition hover:text-red-300">
                 Project details <ArrowUpRight size={17} />
               </a>
             </article>

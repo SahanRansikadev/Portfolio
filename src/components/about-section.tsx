@@ -21,7 +21,7 @@ export function AboutSection() {
             <div className="profile-orbit">
               <div className="profile-image">
                 <Image
-                  src="https://res.cloudinary.com/uf1peiew/image/upload/v1796103088/about_image.png"
+                  src="https://res.cloudinary.com/uf1peiew/image/upload/v1796101559/Screenshot_2026-11-10_130402.png"
                   alt="Sahan Ransika profile"
                   fill
                   sizes="(max-width: 768px) 80vw, 380px"
@@ -40,12 +40,12 @@ export function AboutSection() {
             </p>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="info-tile sm:col-span-2">
-                <GraduationCap className="text-blue-300" size={23} />
+                <GraduationCap className="text-red-300" size={23} />
                 <div><h4>Education</h4><p>Software Engineering · IJSE</p></div>
               </div>
               {highlights.map(({ icon: Icon, title, text }) => (
                 <div key={title} className="info-tile">
-                  <Icon className="shrink-0 text-blue-300" size={23} />
+                  <Icon className="shrink-0 text-red-300" size={23} />
                   <div><h4>{title}</h4><p>{text}</p></div>
                 </div>
               ))}

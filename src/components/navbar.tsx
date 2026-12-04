@@ -16,12 +16,12 @@ export function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-space-950/75 backdrop-blur-xl">
       <nav className="section-container flex h-16 items-center justify-between">
         <a href="#hero" className="flex items-center gap-2 font-bold tracking-wide text-white">
-          <span className="relative block h-10 w-10 overflow-hidden rounded-lg">
+          <span className="relative block h-16 w-16 overflow-hidden rounded-lg">
             <Image
               src="https://res.cloudinary.com/uf1peiew/image/upload/v1796102791/Glossy_SRK_Red_and_White_Emblem.png"
               alt="SRK logo"
               fill
-              sizes="40px"
+              sizes="100px"
               priority
               className="object-contain"
             />
@@ -32,7 +32,7 @@ export function Navbar() {
             <a key={label} href={href} className="text-sm text-slate-300 transition hover:text-white">{label}</a>
           ))}
         </div>
-        <a href="#contact" className="hidden rounded-full border border-blue-400/60 px-5 py-2 text-sm font-semibold text-blue-300 transition hover:bg-blue-500 hover:text-white md:inline-flex">
+        <a href="#contact" className="hidden rounded-full border border-red-400/60 px-5 py-2 text-sm font-semibold text-red-300 transition hover:bg-red-500 hover:text-white md:inline-flex">
           Let&apos;s talk
         </a>
         <button aria-label="Toggle navigation" onClick={() => setOpen(!open)} className="text-white md:hidden">

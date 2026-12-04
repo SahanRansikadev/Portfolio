@@ -7,14 +7,11 @@ export function HeroSection() {
       <SpaceBackground />
       <div className="section-container relative z-10 py-20">
         <div className="max-w-3xl">
-          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[.22em] text-blue-200">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" /> Available for opportunities
-          </p>
           <p className="mb-3 text-lg font-medium text-slate-300">Hi, I&apos;m</p>
           <h1 className="text-5xl font-black leading-[1.08] tracking-tight text-white sm:text-6xl xl:text-7xl">
             Sahan Ransika <span className="text-gradient">Kumara</span>
           </h1>
-          <h2 className="mt-6 text-xl font-semibold text-blue-200 sm:text-2xl">Software Engineering Undergraduate</h2>
+          <h2 className="mt-6 text-xl font-semibold text-red-200 sm:text-2xl">Software Engineering Undergraduate</h2>
           <p className="mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
             I build modern, responsive and scalable software applications, turning ideas into practical digital experiences.
           </p>

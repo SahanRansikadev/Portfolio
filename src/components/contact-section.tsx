@@ -57,7 +57,7 @@ export function ContactSection() {
             <div><label className="form-label" htmlFor="name">Your Name</label><input className="form-input" id="name" name="name" required placeholder="Enter your name" /></div>
             <div><label className="form-label" htmlFor="email">Your Email</label><input className="form-input" id="email" name="email" type="email" required placeholder="you@example.com" /></div>
             <div><label className="form-label" htmlFor="message">Your Message</label><textarea className="form-input min-h-36 resize-y" id="message" name="message" required placeholder="Tell me about your idea..." /></div>
-            {notice && <p role="status" className="text-sm text-blue-200">{notice}</p>}
+            {notice && <p role="status" className="text-sm text-red-200">{notice}</p>}
             <button disabled={sending} className="primary-button w-full justify-center disabled:cursor-not-allowed disabled:opacity-60" type="submit">
               {sending ? "Sending..." : "Send Message"} <Send size={17} />
             </button>
